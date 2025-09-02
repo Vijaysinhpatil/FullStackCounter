@@ -1,0 +1,14 @@
+import mongoose from "mongoose";
+
+const CounterSchema = new mongoose.Schema({
+    count : {
+        type : Number,
+        default : 0
+    },
+    darkMode : {
+      type : Boolean,
+      default : 0
+    }
+})
+
+export default mongoose.model('counter' , CounterSchema)
